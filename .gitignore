@@ -1,0 +1,8 @@
+﻿node_modules/
+out/
+.venv/
+public/**/*.mp4
+public/**/*.mov
+public/**/*.mp3
+public/**/*.wav
+plans/**/*.mp4

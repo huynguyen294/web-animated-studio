@@ -1,0 +1,19 @@
+{
+  "name": "ai-artifacts-animated",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio src/index.js --port 8080",
+    "dev:vi": "remotion studio src/index.js --port 8080 --props=src/shorts/short-01/locales/props.vi.json",
+    "render:short1-hook": "remotion render src/index.js Short1-Section1-Hook out/short1-section1-hook.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "@remotion/player": "4.0.545",
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.545"
+  }
+}
