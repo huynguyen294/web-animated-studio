@@ -36,6 +36,20 @@ import {
   VT2_TOTAL_FRAMES,
 } from './shorts/short-01-vt2/vt2Data.js';
 import {
+  VT3FullVideo,
+  VT3PreviewSec1ToSec2,
+  VT3Section1,
+  VT3Section2,
+  VT3Section3,
+  VT3Section4,
+  VT3Section5,
+} from './shorts/short-01-vt3/VT3Compositions.jsx';
+import {
+  VT3_SEC1_TO_SEC2_FRAMES,
+  VT3_TIMINGS,
+  VT3_TOTAL_FRAMES,
+} from './shorts/short-01-vt3/vt3Data.js';
+import {
   GuideFullVideo,
   GuidePreviewSec1ToSec2,
   GuidePreviewSec1ToSec3,
@@ -239,6 +253,71 @@ const Short1V2PreviewSec1ToSec3 = () => {
 export const RemotionRoot = () => {
   return (
     <>
+      <Folder name="Short-01-VT3-Dark-SaaS">
+        <Composition
+          id="VT3-Full-Video"
+          component={VT3FullVideo}
+          durationInFrames={VT3_TOTAL_FRAMES}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+
+        <Composition
+          id="VT3-Preview-Sec1-to-Sec2"
+          component={VT3PreviewSec1ToSec2}
+          durationInFrames={VT3_SEC1_TO_SEC2_FRAMES}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+
+        <Composition
+          id="VT3-Section1-Hook"
+          component={VT3Section1}
+          durationInFrames={VT3_TIMINGS.section1.durationInFrames}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+
+        <Composition
+          id="VT3-Section2-MarketGap"
+          component={VT3Section2}
+          durationInFrames={VT3_TIMINGS.section2.durationInFrames}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+
+        <Composition
+          id="VT3-Section3-Reveal"
+          component={VT3Section3}
+          durationInFrames={VT3_TIMINGS.section3.durationInFrames}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+
+        <Composition
+          id="VT3-Section4-SameWorkflow"
+          component={VT3Section4}
+          durationInFrames={VT3_TIMINGS.section4.durationInFrames}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+
+        <Composition
+          id="VT3-Section5-OutsideChatLoop"
+          component={VT3Section5}
+          durationInFrames={VT3_TIMINGS.section5.durationInFrames}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
       <Folder name="Guide-01-Installation-Guide">
         <Composition
           id="Guide-Full-Video"
