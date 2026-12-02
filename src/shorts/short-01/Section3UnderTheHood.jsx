@@ -17,7 +17,7 @@ import {
   Server,
   Zap,
 } from 'lucide-react';
-import { BackgroundCanvas } from '../../components/BackgroundCanvas.jsx';
+import { BackgroundCanvas } from '../../components/legacy/BackgroundCanvas.jsx';
 import {
   SectionAudio,
   StandaloneBgm,

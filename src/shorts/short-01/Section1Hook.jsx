@@ -20,9 +20,9 @@ import {
   X,
   Zap,
 } from 'lucide-react';
-import { BackgroundCanvas } from '../../components/BackgroundCanvas.jsx';
-import { KineticHeader } from '../../components/KineticHeader.jsx';
-import { KaraokeCaptions } from '../../components/KaraokeCaptions.jsx';
+import { BackgroundCanvas } from '../../components/legacy/BackgroundCanvas.jsx';
+import { KineticHeader } from '../../components/legacy/KineticHeader.jsx';
+import { KaraokeCaptions } from '../../components/legacy/KaraokeCaptions.jsx';
 import {
   SectionAudio,
   StandaloneBgm,

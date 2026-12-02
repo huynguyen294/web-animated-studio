@@ -6,7 +6,7 @@ import {
   staticFile,
   useCurrentFrame,
 } from 'remotion';
-import { BackgroundCanvas } from '../../components/BackgroundCanvas.jsx';
+import { BackgroundCanvas } from '../../components/legacy/BackgroundCanvas.jsx';
 import {
   GuideCaptions,
   GuideSectionAudio,

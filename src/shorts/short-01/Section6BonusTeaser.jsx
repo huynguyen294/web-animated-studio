@@ -22,8 +22,8 @@ import {
   Square,
   Zap,
 } from 'lucide-react';
-import { BackgroundCanvas } from '../../components/BackgroundCanvas.jsx';
-import { KaraokeCaptions } from '../../components/KaraokeCaptions.jsx';
+import { BackgroundCanvas } from '../../components/legacy/BackgroundCanvas.jsx';
+import { KaraokeCaptions } from '../../components/legacy/KaraokeCaptions.jsx';
 import {
   SectionAudio,
   StandaloneBgm,

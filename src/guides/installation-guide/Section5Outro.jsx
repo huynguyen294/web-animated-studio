@@ -7,7 +7,7 @@ import {
   useCurrentFrame,
 } from 'remotion';
 import { ArrowDown, GitBranch, Globe, Package } from 'lucide-react';
-import { BackgroundCanvas } from '../../components/BackgroundCanvas.jsx';
+import { BackgroundCanvas } from '../../components/legacy/BackgroundCanvas.jsx';
 import {
   GuideCaptions,
   GuideSectionAudio,

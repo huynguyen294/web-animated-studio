@@ -23,6 +23,15 @@ npm run dev:vi     # Studio với props tiếng Việt cho Short 1
 
 Studio tự hot-reload khi file thay đổi. Cổng Studio là 8080, cổng renderer là 8081 (cấu hình trong [remotion.config.js](remotion.config.js)).
 
+## Theme Gallery
+
+Trang web độc lập (Vite + `@remotion/player`) để xem bảng token và preview các component shared theo từng theme:
+
+```bash
+npm run gallery        # Chạy gallery tại http://localhost:5173
+npm run gallery:build  # Build tĩnh ra out/gallery
+```
+
 ## Render
 
 ```bash
@@ -42,7 +51,9 @@ Ví dụ: `npx remotion render src/index.js VT2-Full-Video out/vt2-full.mp4`. T�
 ```text
 src/
   index.js, Root.jsx          Đăng ký toàn bộ composition
-  components/                 Thành phần dùng chung (BackgroundCanvas, KaraokeCaptions, KineticHeader)
+  tokens/                     Hệ thống theme token (base, extendTheme, themes/, ThemeContext)
+  components/legacy/          Component của các video cũ (BackgroundCanvas, KaraokeCaptions, KineticHeader)
+  components/shared/          Component dùng chung theo theme token (backgrounds, KineticWordLine, ElevatedBulletRow, FloatingLogoDisc)
   shorts/
     short-01/                 Short 1 (7 section), có locales en/vi
     short-01-v2/              Phiên bản V2 (Section 1 đến 3)
@@ -50,6 +61,7 @@ src/
     short-01-vt2/             Video VT2: Plan better with your coding agent (4 section)
   guides/
     installation-guide/       Video hướng dẫn cài đặt (5 section)
+gallery/                      Trang Vite xem danh sách theme, token và preview component shared
 public/                       Asset tĩnh (icon, media), mỗi video có thư mục raw/
 plans/                        Script Python dựng video demo và ghi chú ý tưởng
 ```

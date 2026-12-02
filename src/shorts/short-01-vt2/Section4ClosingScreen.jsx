@@ -9,7 +9,7 @@ import {
   useVideoConfig,
 } from 'remotion';
 import { Bell, BellRing, Check, Download } from 'lucide-react';
-import { BackgroundCanvas } from '../../components/BackgroundCanvas.jsx';
+import { BackgroundCanvas } from '../../components/legacy/BackgroundCanvas.jsx';
 import { VT2_SECTIONS, VT2_TIMINGS } from './vt2Data.js';
 import {
   VT2Captions,

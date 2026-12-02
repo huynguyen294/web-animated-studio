@@ -7,7 +7,7 @@ import {
   useVideoConfig,
 } from 'remotion';
 import { AlertTriangle, CheckCircle2, Sparkles, XCircle } from 'lucide-react';
-import { BackgroundCanvas } from '../../components/BackgroundCanvas.jsx';
+import { BackgroundCanvas } from '../../components/legacy/BackgroundCanvas.jsx';
 import { VT1_SECTIONS, VT1_TIMINGS } from './vt1Data.js';
 import {
   VT1Captions,
